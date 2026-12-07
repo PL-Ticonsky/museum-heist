@@ -1,5 +1,7 @@
 # Museum Heist
 
+**Español** · [English](README.en.md) · [简体中文](README.zh-Hans.md)
+
 Un juego de sigilo de escritorio. Recorre las salas del museo, recoge piezas valiosas y encuentra la salida antes de activar la alarma. Cada movimiento cuenta: los guardias y las cámaras vigilan el tablero, y las paredes bloquean su visión.
 
 ![Python](https://img.shields.io/badge/Python-Interfaz-24345c?logo=python&logoColor=white)
